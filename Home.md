@@ -1,4 +1,4 @@
 # Getting started
 
-* [System Requirements](../System Requirements)
-* [Installation](../Installation)
+* [System Requirements](System-Requirements)
+* [Installation](Installation)
