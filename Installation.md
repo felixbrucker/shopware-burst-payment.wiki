@@ -1,5 +1,3 @@
-# Installation
-
 This plugin can be installed via composer or as a .zip file via the administration.
 
 ### Release zip file
