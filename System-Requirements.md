@@ -5,7 +5,7 @@ To receive BURST payments a BURST address is required, which can be obtained whe
 _While it is recommended to run your own BURST full node, online wallets can be used as well._
 
 
-### Plugin Version Support matrix
+### Plugin Version Support Matrix
  
 | Version 	| Requirements               	|
 |---------	|----------------------------	|
