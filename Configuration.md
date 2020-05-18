@@ -1,5 +1,3 @@
-# Configuration
-
 ![](assets/img/config.png)
 
 The plugin config has several config options:
