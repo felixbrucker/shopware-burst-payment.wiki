@@ -1,3 +1,5 @@
+## Plugin Configuration
+
 ![](assets/img/config.png)
 
 The plugin config has several config options:
@@ -8,3 +10,12 @@ The plugin config has several config options:
 
 
 The plugin validates the Burst address when saving the configuration, as well as verifying if the configured wallet is reachable.
+
+## Activating the payment method
+
+![](assets/img/payment-method-list.png)
+![](assets/img/payment-method-activate.png)
+
+## Adding the payment method to the sales channel
+
+![](assets/img/add-payment-method-to-sales-channel.png)
