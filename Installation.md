@@ -10,4 +10,5 @@ Obtain the latest release zip from [here](https://github.com/felixbrucker/shopwa
 composer require felixbrucker/shopware-burst-payment
 cd vendor/felixbrucker/shopware-burst-payment && npm install && npm build
 bin/console plugin:install --activate BurstPayment
+bin/console cache:clear
 ```
