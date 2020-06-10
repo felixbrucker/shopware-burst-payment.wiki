@@ -1,5 +1,5 @@
 ### Requirements:
-* Shopware >= 6.2.0
+* Shopware >= 6.2.0 with scheduled tasks configured
 * PHP >= 7.2
 * BURST address
 * BURST wallet (full node)
